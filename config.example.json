@@ -1,0 +1,8 @@
+{
+  "name": "Friend",
+  "greeting": "Hi,",
+  "sites": [
+    { "label": "YouTube", "url": "https://www.youtube.com" },
+    { "label": "GitHub", "url": "https://github.com", "icon": "link" }
+  ]
+}
